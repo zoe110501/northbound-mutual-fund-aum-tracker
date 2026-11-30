@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-11-23T08:59:57.398832+00:00",
-  "fx_as_of_date": "2026-11-23",
+  "run_at_utc": "2026-11-30T09:50:29.407849+00:00",
+  "fx_as_of_date": "2026-11-30",
   "fx_rates_to_usd": {
-    "CNY": 0.14975
+    "CNY": 0.15028
   },
   "results": [
     {
@@ -18,8 +18,8 @@
         "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FABC_commentary_202610_EN_Final.pdf",
         "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FAPM_commentary_202609_EN_Final.pdf",
         "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FASB_commentary_202608_EN.pdf",
-        "https://www.buim.com/literature-download",
-        "https://www.buim.com/featured-funds"
+        "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FASB_commentary_202611_EN.pdf",
+        "https://www.buim.com/literature-download"
       ],
       "errors": [
         "No global fund AUM evidence extracted.",
@@ -288,68 +288,68 @@
     {
       "manager": "摩根基金(亚洲)",
       "official_site": "https://am.jpmorgan.com/hk/en/asset-management/adv/",
-      "global_total_usd": 11645600000.0,
+      "global_total_usd": 10289500000.0,
       "mainland_total_usd": 0,
       "global_evidence": [
         {
           "target_name": "摩根亚洲总收益债券基金",
-          "amount": 2177300000.0,
+          "amount": 2093699999.9999998,
           "currency": "USD",
-          "amount_usd": 2177300000.0,
+          "amount_usd": 2093699999.9999998,
           "fx_rate_to_usd": 1.0,
           "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_asian_total_return_bond_e.pdf",
           "label": "fund size",
-          "context": " other debt securities. Expertise Fund Manager Julio Callegari, Jason Pang, Selina Yu Fund Information ((mth) - USD) Fund base currency USD Total fund size (m) USD 2,177.3 SEDOL B42HMC2 ISIN code HK0000055597 Bloomberg code JFASTRE HK Current charge Initial : 3.0% of NAV Redemption : 0% Management fee : 1.0% p.a. Denominated curre"
+          "context": " other debt securities. Expertise Fund Manager Julio Callegari, Jason Pang, Selina Yu Fund Information ((mth) - USD) Fund base currency USD Total fund size (m) USD 2,093.7 SEDOL B42HMC2 ISIN code HK0000055597 Bloomberg code JFASTRE HK Current charge Initial : 3.0% of NAV Redemption : 0% Management fee : 1.0% p.a. Denominated curre"
         },
         {
           "target_name": "摩根太平洋证券基金",
-          "amount": 745700000.0,
+          "amount": 661000000.0,
           "currency": "USD",
-          "amount_usd": 745700000.0,
+          "amount_usd": 661000000.0,
           "fx_rate_to_usd": 1.0,
           "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_pacific_securities_e.pdf",
           "label": "fund size",
-          "context": "ng Japan, Australia and New Zealand. Expertise Fund Manager Robert Lloyd, Aisa Ogoshi Fund Information ((acc) - USD) Fund base currency USD Total fund size (m) USD 745.7 SEDOL B42GYV2 ISIN code HK0000055746 Bloomberg code JFPACSI HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
+          "context": "ng Japan, Australia and New Zealand. Expertise Fund Manager Robert Lloyd, Aisa Ogoshi Fund Information ((acc) - USD) Fund base currency USD Total fund size (m) USD 661.0 SEDOL B42GYV2 ISIN code HK0000055746 Bloomberg code JFPACSI HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
         },
         {
           "target_name": "摩根亚洲股息基金",
-          "amount": 3515300000.0,
+          "amount": 3009500000.0,
           "currency": "USD",
-          "amount_usd": 3515300000.0,
+          "amount_usd": 3009500000.0,
           "fx_rate_to_usd": 1.0,
           "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_asia_equity_dividend_e.pdf",
           "label": "fund size",
-          "context": "ent manager expects to pay dividends. Expertise Fund Manager Julie Ho, Ruben Lienhard Fund Information ((mth) - USD) Fund base currency USD Total fund size (m) USD 3,515.3 SEDOL BBMT4W1 ISIN code HK0000151891 Bloomberg code JPAEDUS HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
+          "context": "ent manager expects to pay dividends. Expertise Fund Manager Julie Ho, Ruben Lienhard Fund Information ((mth) - USD) Fund base currency USD Total fund size (m) USD 3,009.5 SEDOL BBMT4W1 ISIN code HK0000151891 Bloomberg code JPAEDUS HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
         },
         {
           "target_name": "摩根国际债券基金",
-          "amount": 2010600000.0,
+          "amount": 1956100000.0,
           "currency": "USD",
-          "amount_usd": 2010600000.0,
+          "amount_usd": 1956100000.0,
           "fx_rate_to_usd": 1.0,
           "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_global_bond_e.pdf",
           "label": "fund size",
-          "context": "global investment grade debt securities. Expertise Fund Manager Arjun Vij, Jason Pang Fund Information ((san) - USD) Fund base currency USD Total fund size (m) USD 2,010.6 SEDOL B42HQ19 ISIN code HK0000055654 Bloomberg code JFGLBTI HK Current charge Initial : 3.0% of NAV Redemption : 0% Management fee : 0.8% p.a. Denominated curre"
+          "context": "global investment grade debt securities. Expertise Fund Manager Arjun Vij, Jason Pang Fund Information ((san) - USD) Fund base currency USD Total fund size (m) USD 1,956.1 SEDOL B42HQ19 ISIN code HK0000055654 Bloomberg code JFGLBTI HK Current charge Initial : 3.0% of NAV Redemption : 0% Management fee : 0.8% p.a. Denominated curre"
         },
         {
           "target_name": "摩根太平洋科技基金",
-          "amount": 2072300000.0000002,
+          "amount": 1700600000.0,
           "currency": "USD",
-          "amount_usd": 2072300000.0000002,
+          "amount_usd": 1700600000.0,
           "fx_rate_to_usd": 1.0,
           "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_pacific_tech_e.pdf",
           "label": "fund size",
-          "context": "he Pacific region, including Japan. Expertise Fund Manager Oliver Cox, Ruben Lienhard Fund Information ((acc) - USD) Fund base currency USD Total fund size (m) USD 2,072.3 SEDOL B42H374 ISIN code HK0000055761 Bloomberg code JFPTECI HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
+          "context": "he Pacific region, including Japan. Expertise Fund Manager Oliver Cox, Ruben Lienhard Fund Information ((acc) - USD) Fund base currency USD Total fund size (m) USD 1,700.6 SEDOL B42H374 ISIN code HK0000055761 Bloomberg code JFPTECI HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
         },
         {
           "target_name": "摩根亚洲增长基金",
-          "amount": 1124400000.0,
+          "amount": 868600000.0,
           "currency": "USD",
-          "amount_usd": 1124400000.0,
+          "amount_usd": 868600000.0,
           "fx_rate_to_usd": 1.0,
           "source_url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/asiapacific/hk/en/literature/fact-sheet/jpmorgan_asia_growth_e.pdf",
           "label": "fund size",
-          "context": "owth in Asian economies. Expertise Fund Manager Joanna Kwok, Desmond Loh, Mark Davids Fund Information ((acc) - USD) Fund base currency USD Total fund size (m) USD 1,124.4 SEDOL B1XDC06 ISIN code HK0000038148 Bloomberg code JFASDOM HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
+          "context": "owth in Asian economies. Expertise Fund Manager Joanna Kwok, Desmond Loh, Mark Davids Fund Information ((acc) - USD) Fund base currency USD Total fund size (m) USD 868.6 SEDOL B1XDC06 ISIN code HK0000038148 Bloomberg code JFASDOM HK Current charge Initial : 5.0% of NAV Redemption : 0% Management fee : 1.5% p.a. Denominated curre"
         }
       ],
       "mainland_evidence": [],
