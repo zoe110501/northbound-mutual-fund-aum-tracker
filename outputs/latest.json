@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-11-30T09:50:29.407849+00:00",
-  "fx_as_of_date": "2026-11-30",
+  "run_at_utc": "2026-12-07T09:47:39.125211+00:00",
+  "fx_as_of_date": "2026-12-07",
   "fx_rates_to_usd": {
-    "CNY": 0.15028
+    "CNY": 0.14991
   },
   "results": [
     {
@@ -17,9 +17,9 @@
         "https://www.buim.com/BU-MRF",
         "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FABC_commentary_202610_EN_Final.pdf",
         "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FAPM_commentary_202609_EN_Final.pdf",
-        "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FASB_commentary_202608_EN.pdf",
         "https://www.buim.com/get_pdf.php?pdf=images%2Fdata%2FFund_Commentary%2F2026%2FASB_commentary_202611_EN.pdf",
-        "https://www.buim.com/literature-download"
+        "https://www.buim.com/literature-download",
+        "https://www.buim.com/featured-funds"
       ],
       "errors": [
         "No global fund AUM evidence extracted.",
