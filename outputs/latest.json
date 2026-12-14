@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-12-07T09:47:39.125211+00:00",
-  "fx_as_of_date": "2026-12-07",
+  "run_at_utc": "2026-12-14T15:36:20.201049+00:00",
+  "fx_as_of_date": "2026-12-14",
   "fx_rates_to_usd": {
-    "CNY": 0.14991
+    "CNY": 0.14943
   },
   "results": [
     {
@@ -270,11 +270,11 @@
         "https://www.valuepartners-group.com/en/products-services/funds/",
         "https://www.valuepartners-group.com/en/products-services/funds/fund-documents-hong-kong-retail-investors/",
         "https://www.valuepartners-group.com/wp-content/uploads/2020/02/HKSFC_Factsheet_annual-performance_20191231.pdf",
-        "https://www.valuepartners-group.com/ftp/files/reports/cg/001_fact_sheet/eng/cg_fact_sheet_2026-10-01_en.pdf",
+        "https://www.valuepartners-group.com/ftp/files/reports/cg/001_fact_sheet/eng/cg_fact_sheet_2026-11-01_en.pdf",
         "https://www.valuepartners-group.com/ftp/files/reports/hdlv/001_fact_sheet/eng/hdlv_fact_sheet_2026-10-01_en.pdf",
-        "https://www.valuepartners-group.com/ftp/files/reports/vacb/001_fact_sheet/eng/vacb_fact_sheet_2026-10-01_en.pdf",
-        "https://www.valuepartners-group.com/ftp/files/reports/vaif/001_fact_sheet/eng/vaif_fact_sheet_2026-10-01_en.pdf",
-        "https://www.valuepartners-group.com/ftp/files/reports/vaio/001_fact_sheet/eng/vaio_fact_sheet_2026-10-01_en.pdf",
+        "https://www.valuepartners-group.com/ftp/files/reports/vacb/001_fact_sheet/eng/vacb_fact_sheet_2026-11-01_en.pdf",
+        "https://www.valuepartners-group.com/ftp/files/reports/vaif/001_fact_sheet/eng/vaif_fact_sheet_2026-11-01_en.pdf",
+        "https://www.valuepartners-group.com/ftp/files/reports/vaio/001_fact_sheet/eng/vaio_fact_sheet_2026-11-01_en.pdf",
         "https://www.valuepartners-group.com/wp-content/uploads/2025/10/VP Choice Investment Funds - VPHE & VPHB_FS_final - 20250619.pdf",
         "https://www.valuepartners-group.com/wp-content/uploads/2025/02/Value-Partners-Choice-Investment-Funds-Interim-Report-2024.pdf",
         "https://www.valuepartners-group.com/en/products-services/"
@@ -463,8 +463,8 @@
       "mainland_evidence": [],
       "fetched_urls": [],
       "errors": [
-        "Link discovery failed for https://www.haitongetf.com.hk/asm/en-us: HTTPSConnectionPool(host='www.haitongetf.com.hk', port=443): Max retries exceeded with url: /asm/en-us (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.haitongetf.com.hk'. (_ssl.c:1011)\")))",
-        "Fetch failed for https://www.haitongetf.com.hk/asm/en-us: HTTPSConnectionPool(host='www.haitongetf.com.hk', port=443): Max retries exceeded with url: /asm/en-us (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.haitongetf.com.hk'. (_ssl.c:1011)\")))",
+        "Link discovery failed for https://www.haitongetf.com.hk/asm/en-us: HTTPSConnectionPool(host='www.haitongetf.com.hk', port=443): Max retries exceeded with url: /asm/en-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haitongetf.com.hk', port=443) at 0x7c57c7bd1c40>, 'Connection to www.haitongetf.com.hk timed out. (connect timeout=15)'))",
+        "Fetch failed for https://www.haitongetf.com.hk/asm/en-us: HTTPSConnectionPool(host='www.haitongetf.com.hk', port=443): Max retries exceeded with url: /asm/en-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haitongetf.com.hk', port=443) at 0x7c57c7c7aae0>, 'Connection to www.haitongetf.com.hk timed out. (connect timeout=15)'))",
         "No global fund AUM evidence extracted.",
         "No mainland share-class AUM evidence extracted."
       ]
