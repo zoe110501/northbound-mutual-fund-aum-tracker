@@ -1,8 +1,8 @@
 {
-  "run_at_utc": "2026-12-14T15:36:20.201049+00:00",
-  "fx_as_of_date": "2026-12-14",
+  "run_at_utc": "2026-12-21T07:14:17.042136+00:00",
+  "fx_as_of_date": "2026-12-21",
   "fx_rates_to_usd": {
-    "CNY": 0.14943
+    "CNY": 0.14917
   },
   "results": [
     {
@@ -363,7 +363,7 @@
         "https://am.jpmorgan.com/hk/en/asset-management/adv/",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-documents/",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-explorer/mainland-hk-mrf-funds",
-        "https://am.jpmorgan.com/hk/en/asset-management/adv/insights/market-insights/mid-year-outlook-2026/",
+        "https://am.jpmorgan.com/hk/en/asset-management/adv/insights/market-insights/market-outlook-2027/",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-explorer",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-explorer/retail-funds"
       ],
@@ -382,7 +382,7 @@
         "https://am.jpmorgan.com/hk/en/asset-management/adv/",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-documents/",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-explorer/mainland-hk-mrf-funds",
-        "https://am.jpmorgan.com/hk/en/asset-management/adv/insights/market-insights/mid-year-outlook-2026/",
+        "https://am.jpmorgan.com/hk/en/asset-management/adv/insights/market-insights/market-outlook-2027/",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-explorer",
         "https://am.jpmorgan.com/hk/en/asset-management/adv/products/fund-explorer/retail-funds"
       ],
@@ -461,10 +461,15 @@
       "mainland_total_usd": 0,
       "global_evidence": [],
       "mainland_evidence": [],
-      "fetched_urls": [],
+      "fetched_urls": [
+        "https://www.haitongetf.com.hk/asm/en-us",
+        "https://www.haitongetf.com.hk/hti_content/images/funds/Haitong_China_A-Share_Investment_Fund/Announcement/142/en-US/Haitong Low Carbon Pioneer Equity Fund - Our approach to climate risk management - 20220819.pdf",
+        "https://www.haitongetf.com.hk/hti_content/images/funds/Haitong_China_A-Share_Investment_Fund/Announcement/145/en-US/Haitong Low Carbon Pioneer Equity Fund - Our approach to Climate Risk Management - Enhanced Disclosure - 20221118.pdf",
+        "https://www.haitongetf.com.hk/asm",
+        "https://www.haitongetf.com.hk/asm/en-us/Home/Library?topmenu=1",
+        "https://www.haitongetf.com.hk/funds"
+      ],
       "errors": [
-        "Link discovery failed for https://www.haitongetf.com.hk/asm/en-us: HTTPSConnectionPool(host='www.haitongetf.com.hk', port=443): Max retries exceeded with url: /asm/en-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haitongetf.com.hk', port=443) at 0x7c57c7bd1c40>, 'Connection to www.haitongetf.com.hk timed out. (connect timeout=15)'))",
-        "Fetch failed for https://www.haitongetf.com.hk/asm/en-us: HTTPSConnectionPool(host='www.haitongetf.com.hk', port=443): Max retries exceeded with url: /asm/en-us (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.haitongetf.com.hk', port=443) at 0x7c57c7c7aae0>, 'Connection to www.haitongetf.com.hk timed out. (connect timeout=15)'))",
         "No global fund AUM evidence extracted.",
         "No mainland share-class AUM evidence extracted."
       ]
